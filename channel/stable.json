@@ -3,23 +3,23 @@
     "schema": 1,
     "product": "ZWPipe",
     "channel": "stable",
-    "sequence": 15,
-    "issued_at": "2026-11-30T08:54:49.653200+00:00",
+    "sequence": 16,
+    "issued_at": "2026-12-16T01:16:09.501931+00:00",
     "expires_at": "2027-11-18T08:35:15.843136+00:00",
     "enabled": true,
     "min_version": "0.5.0",
-    "latest_version": "0.9.1",
+    "latest_version": "0.9.2",
     "blocked_versions": [],
-    "message_ko": "0.9.1 선택 업데이트입니다. 변경 사항과 Windows 구성요소 설치 조건은 배포 페이지에서 확인하세요. https://github.com/onple/zwpipe/releases/tag/v0.9.1",
-    "message_en": "Optional 0.9.1 update. See the release page for changes and Windows component terms. https://github.com/onple/zwpipe/releases/tag/v0.9.1",
+    "message_ko": "0.9.2 선택 업데이트입니다. 변경 사항과 Windows 구성요소 설치 조건은 배포 페이지에서 확인하세요. https://github.com/onple/zwpipe/releases/tag/v0.9.2",
+    "message_en": "Optional 0.9.2 update. See the release page for changes and Windows component terms. https://github.com/onple/zwpipe/releases/tag/v0.9.2",
     "update": {
-      "version": "0.9.1",
-      "url": "https://github.com/onple/zwpipe/releases/download/v0.9.1/ZWPipe-0.9.1-Setup.exe",
-      "size_bytes": 61082392,
-      "sha256": "f0cafd04e975cbf6381639f909f9690689927f8fd692f677f1e05fe0db81da04",
-      "application_sha256": "6f071e74553cbdf478d2fab1871d2ef0ac6b32e0b2a62df410c60f5144083586"
+      "version": "0.9.2",
+      "url": "https://github.com/onple/zwpipe/releases/download/v0.9.2/ZWPipe-0.9.2-Setup.exe",
+      "size_bytes": 62306342,
+      "sha256": "68b0370312df9fc07ea58921f89c1a3d6fd71675842774c3659ab96910454c43",
+      "application_sha256": "a7b19003fe8739a2faeea9f2202ec7ae8828d7e7a1d3832cad8b9e37dc2ffa63"
     }
   },
-  "signature": "P8k+XikrkDKgWFtAgb8RH+Si7CMvwYxpZAFlRJd/ISlG3SO51aUn4lqE/1/y/zASAqqVgNJKAqKnIOCM39EbBw==",
+  "signature": "TRCyYhpS/L9aHHruE4hjQ2P34MPE1Jc3uvTpeq6QGdOgeNOIIrkBUr6gScGzu03nvL2CdLDtHZ4soBHVmFYMAQ==",
   "key_id": "ed25519-04da1c524e6c2d4d"
 }
