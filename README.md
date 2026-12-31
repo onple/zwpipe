@@ -6,13 +6,22 @@ ZWCAD 2026용 배관 설계 도구의 배포 저장소입니다.
 
 ### [0.9.5 선택 업데이트](https://github.com/onple/zwpipe/releases/tag/v0.9.5)
 
-[설치 EXE](https://github.com/onple/zwpipe/releases/download/v0.9.5/ZWPipe-0.9.5-Setup.exe) · [사용설명서 PDF](https://github.com/onple/zwpipe/releases/download/v0.9.5/ZWPipe-Guide-KO.pdf) · [실습 도면과 검토표 ZIP](https://github.com/onple/zwpipe/releases/download/v0.9.5/ZWPipe-Practice-0.9.5.zip) · [검색용 HTML](https://github.com/onple/zwpipe/releases/download/v0.9.5/ZWPipe-Current-Drawing.html)
+[전체 기능 가이드 PDF · 164쪽](https://github.com/onple/zwpipe/releases/download/v0.9.5/ZWPipe-0.9.5-Features-KO.pdf) · [전체 기능 검색과 입력 화면 HTML](https://github.com/onple/zwpipe/releases/download/v0.9.5/ZWPipe-0.9.5-Features-KO.html)
 
-설계와 연결한 DWG를 저장하고 ZWCAD 창에 그 도면 한 장만 열어 두세요. **ZWPipe → 물량·시공**에서 물량 증감(`ZWPQDIFF`), 발주 검토(`ZWPORDER`), 토량 대조(`ZWPCUTVIEW`)를 실행할 수 있습니다.
+도면의 선과 문자로 관망을 만들고 측점과 종횡단도를 작성할 수 있습니다. 물량 산출과 발주 비교, 지도·지형 활용, 상하수도 관망 해석, 현장 조사와 납품까지 업무별로 찾아보세요.
+
+- **ZWCAD 명령 206개**는 명령줄에서 직접 실행하거나 `ZWPCOMMANDS`로 찾습니다.
+- **설계 도구 270개**는 `ZWPWORKBENCH` → 설계 기능 → 도구 검색에서 찾습니다. 각 도구의 입력 화면과 실행 방법이 있습니다.
+
+두 목록은 실행 위치별로 구분해 같은 기능이 양쪽에 있을 수 있습니다. HTML을 저장한 뒤 브라우저에서 열어 보세요. 전체 기능 PDF도 같은 폴더에 저장하면 검색 결과에서 해당 쪽으로 이동할 수 있습니다.
+
+[설치 EXE](https://github.com/onple/zwpipe/releases/download/v0.9.5/ZWPipe-0.9.5-Setup.exe) · [49쪽 실습 안내 PDF](https://github.com/onple/zwpipe/releases/download/v0.9.5/ZWPipe-Guide-KO.pdf) · [실습 도면과 검토표 ZIP](https://github.com/onple/zwpipe/releases/download/v0.9.5/ZWPipe-Practice-0.9.5.zip) · [도면 명령 색인 HTML](https://github.com/onple/zwpipe/releases/download/v0.9.5/ZWPipe-Current-Drawing.html)
+
+물량·발주 대조를 시작하려면 설계와 연결한 DWG를 저장하고 ZWCAD 창에 그 도면 한 장만 열어 두세요. **ZWPipe → 물량·시공**에서 물량 증감(`ZWPQDIFF`), 발주 검토(`ZWPORDER`), 토량 대조(`ZWPCUTVIEW`)를 실행할 수 있습니다.
 
 0.9.5에서는 발주 검토를 처음 열 때도 미리 선택한 관로가 목록에 유지됩니다. 기존 사용자는 `ZWPUPDATE`로 업데이트할 수 있습니다. 이전 버전도 계속 사용할 수 있습니다.
 
-처음에는 실습 ZIP을 풀고 `ZWPipe-Start.html`을 여세요. 설명서 29쪽에서 110 m 관로 등록, 연장 검산, 발주와 물량 대조 실습으로 이동할 수 있습니다.
+처음에는 실습 ZIP을 풀고 `ZWPipe-Start.html`을 여세요. 49쪽 실습 안내 PDF 29쪽에서 110 m 관로 등록, 연장 검산, 발주와 물량 대조 실습으로 이동할 수 있습니다.
 
 ### 0.9.1 실습 자료
 
