@@ -4,11 +4,13 @@ ZWCAD 2026용 배관 설계 도구의 배포 저장소입니다.
 
 설치 EXE와 PDF 사용 설명서는 [Releases](https://github.com/onple/zwpipe/releases)에서 제공합니다. 이 저장소에는 프로그램 소스나 운영용 개인키를 보관하지 않습니다.
 
-### [0.9.4 선택 업데이트](https://github.com/onple/zwpipe/releases/tag/v0.9.4)
+### [0.9.5 선택 업데이트](https://github.com/onple/zwpipe/releases/tag/v0.9.5)
 
-[설치 EXE](https://github.com/onple/zwpipe/releases/download/v0.9.4/ZWPipe-0.9.4-Setup.exe) · [사용설명서 PDF](https://github.com/onple/zwpipe/releases/download/v0.9.4/ZWPipe-Guide-KO.pdf) · [실습 도면과 검토표 ZIP](https://github.com/onple/zwpipe/releases/download/v0.9.4/ZWPipe-Practice-0.9.4.zip) · [검색용 HTML](https://github.com/onple/zwpipe/releases/download/v0.9.4/ZWPipe-Current-Drawing.html)
+[설치 EXE](https://github.com/onple/zwpipe/releases/download/v0.9.5/ZWPipe-0.9.5-Setup.exe) · [사용설명서 PDF](https://github.com/onple/zwpipe/releases/download/v0.9.5/ZWPipe-Guide-KO.pdf) · [실습 도면과 검토표 ZIP](https://github.com/onple/zwpipe/releases/download/v0.9.5/ZWPipe-Practice-0.9.5.zip) · [검색용 HTML](https://github.com/onple/zwpipe/releases/download/v0.9.5/ZWPipe-Current-Drawing.html)
 
-설계와 연결한 DWG를 저장하고 ZWCAD 창에 그 도면 한 장만 열어 두세요. **ZWPipe → 물량·시공**에서 물량 증감(`ZWPQDIFF`), 발주 검토(`ZWPORDER`), 토량 대조(`ZWPCUTVIEW`)를 실행할 수 있습니다. 기존 버전도 계속 사용할 수 있습니다.
+설계와 연결한 DWG를 저장하고 ZWCAD 창에 그 도면 한 장만 열어 두세요. **ZWPipe → 물량·시공**에서 물량 증감(`ZWPQDIFF`), 발주 검토(`ZWPORDER`), 토량 대조(`ZWPCUTVIEW`)를 실행할 수 있습니다.
+
+0.9.5에서는 발주 검토를 처음 열 때도 미리 선택한 관로가 목록에 유지됩니다. 기존 사용자는 `ZWPUPDATE`로 업데이트할 수 있습니다. 이전 버전도 계속 사용할 수 있습니다.
 
 처음에는 실습 ZIP을 풀고 `ZWPipe-Start.html`을 여세요. 설명서 29쪽에서 110 m 관로 등록, 연장 검산, 발주와 물량 대조 실습으로 이동할 수 있습니다.
 
