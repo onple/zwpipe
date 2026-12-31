@@ -3,23 +3,23 @@
     "schema": 1,
     "product": "ZWPipe",
     "channel": "stable",
-    "sequence": 18,
-    "issued_at": "2026-12-31T01:23:15.914630+00:00",
+    "sequence": 19,
+    "issued_at": "2026-12-31T01:55:48.437848+00:00",
     "expires_at": "2027-11-18T08:35:15.843136+00:00",
     "enabled": true,
     "min_version": "0.5.0",
-    "latest_version": "0.9.4",
+    "latest_version": "0.9.5",
     "blocked_versions": [],
-    "message_ko": "0.9.4 선택 업데이트입니다. 물량 증감, 발주 검토, 토량 대조를 리본에서 실행할 수 있습니다. 사용 조건과 변경 사항은 배포 페이지에서 확인하세요. https://github.com/onple/zwpipe/releases/tag/v0.9.4",
-    "message_en": "Optional 0.9.4 update. See the release page for changes and Windows component terms. https://github.com/onple/zwpipe/releases/tag/v0.9.4",
+    "message_ko": "0.9.5 선택 업데이트입니다. 발주 검토를 처음 열 때 선택한 관로가 풀리던 문제를 수정했습니다. 사용 조건과 변경 사항은 배포 페이지에서 확인하세요. https://github.com/onple/zwpipe/releases/tag/v0.9.5",
+    "message_en": "Optional 0.9.5 update. See the release page for changes and Windows component terms. https://github.com/onple/zwpipe/releases/tag/v0.9.5",
     "update": {
-      "version": "0.9.4",
-      "url": "https://github.com/onple/zwpipe/releases/download/v0.9.4/ZWPipe-0.9.4-Setup.exe",
-      "size_bytes": 62033555,
-      "sha256": "5257397143e2f9aa87abbee294387da60cfb77462a218097fee14a3b0035ccac",
-      "application_sha256": "50f63bee62f1b7d28c65f35f8c8b2bf29395ffc9666b0c3c36ec7425b8e49b55"
+      "version": "0.9.5",
+      "url": "https://github.com/onple/zwpipe/releases/download/v0.9.5/ZWPipe-0.9.5-Setup.exe",
+      "size_bytes": 62031135,
+      "sha256": "6870895a16afca08096c1c628a0cdc3523f77c0dda259f02dc192909f9ca9149",
+      "application_sha256": "9b5c2be5b46bef21ca9f697e31067786567dfec734173dff25a5285ec575d5e9"
     }
   },
-  "signature": "QtMvT2uYcnyZzhCsUj2sa+RvRD82uNC6ZHOCBFbGZ6LLz4/HNsr6OhDC8s5lIqIJ8Mg9FrJxRvf2GCdSrx80Bg==",
+  "signature": "bDkKeVbcaSqeOwEoTOUSdLfRj92XHP5SCSrBYai1lXBWXd2SZwQxlxDx4Y7dlS/HiBBAd8wsLx1SuSLTeNHVDw==",
   "key_id": "ed25519-04da1c524e6c2d4d"
 }
